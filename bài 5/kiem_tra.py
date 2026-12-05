@@ -139,7 +139,6 @@ CHECKS = [
 ]
 
 
-# Các phím mục cuối tự gõ vào main.py, theo thứ tự (chuỗi rỗng là bấm Enter không nhập gì).
 KEYS = [
     '1',
     '2',
