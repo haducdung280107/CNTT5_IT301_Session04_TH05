@@ -5,7 +5,7 @@ Số dư = tổng NAP - tổng CHI. Có hai cách cài: ĐỆ QUY (theo chỉ s�
 """
 import timeit
 
-RECURSION_SAFE = 500           # lịch sử dài hơn mức này thì không dùng bản đệ quy
+RECURSION_SAFE = 500          
 SAMPLE_TXS = [
     ["ZP001", "NAP", 500000], ["ZP002", "CHI", 45000], ["ZP003", "CHI", 120000],
     ["ZP004", "NAP", 200000], ["ZP005", "CHI", 89000], ["ZP006", "CHI", 35000],
@@ -29,7 +29,6 @@ def money(amount):
 
 def net_rec(txs, i=0):
     """Số dư của txs[i:]. Đệ quy theo chỉ số i (không cắt list), không vòng lặp."""
-    # Cơ sở: hết danh sách thì số dư phần còn lại là 0.
     if i >= len(txs):
         return 0
     loai = txs[i][1]
